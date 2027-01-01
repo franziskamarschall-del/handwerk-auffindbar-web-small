@@ -229,7 +229,7 @@
     article p a:hover, article li a:hover { color: #fff; }
   
     /* Bauplan-Seite */
-    .bp .pricebox{display:grid;grid-template-columns:1fr 1fr;gap:28px;background:var(--card);border:2px solid var(--lime);border-radius:18px;padding:34px}
+    .bp .pricebox{display:block;max-width:900px;gap:28px;background:var(--card);border:2px solid var(--lime);border-radius:18px;padding:34px}
     @media(max-width:720px){.bp .pricebox{grid-template-columns:1fr;padding:24px}}
     .bp .bigprice{font-size:64px;font-weight:800;color:var(--lime);line-height:1;margin:4px 0 10px}
     .bp .pp{font-size:15px;color:var(--muted);margin-bottom:22px}
@@ -340,7 +340,7 @@
       <a class="btn btn-primary" href="https://wa.me/491755702816?text=BAUPLAN%20(Website)" target="_blank" rel="noopener">Jetzt starten · 249 €</a>
       <a class="btn btn-secondary" href="https://wa.me/491755702816?text=CHECK%20(Website)" target="_blank" rel="noopener">Erst kostenlos prüfen lassen</a>
     </div>
-    <p class="micro">Name und Ort schicken, fertig. <strong>Du zahlst erst, wenn du deinen Bauplan hast.</strong></p>
+    <p class="micro">Name und Ort schicken, fertig. Antwort in 2 Werktagen.</p>
     <div class="trust">
       <img src="/images/franziska-lachend.jpg" alt="Franziska Marschall" width="56" height="56">
       <p><strong>Franziska Marschall</strong><br>Keine Agentur, eine Person. Ich verkauf dir keine Website und keine Werbung.</p>
@@ -396,25 +396,11 @@
         <span class="eyebrow">Der Bauplan</span>
         <div class="bigprice">249 €</div>
         <p class="pp">Festpreis · <strong>du zahlst erst nach Lieferung</strong> · kein Abo · mit oder ohne Website</p>
+        <p class="pp" style="margin-top:-10px">Ein einziger neuer Auftrag ist für die meisten Betriebe mehr wert als 249 €. Versprechen kann ich dir keinen – aber ich sag dir genau, woran es hängt.</p>
         <a class="btn btn-primary" href="https://wa.me/491755702816?text=BAUPLAN%20(Website)" target="_blank" rel="noopener">Jetzt starten</a>
       </div>
-      <ul class="incl">
-        <li>Kundenblick: Google, Maps, ChatGPT</li>
-        <li>Alle Baustellen, nach Wichtigkeit</li>
-        <li>Fertige Texte für Profil und Website</li>
-        <li>Google-Profil trag ich dir ein</li>
-        <li>Liste für deinen Webdesigner</li>
-        <li>Abnahme + 14 Tage Rückfragen</li>
-        <li>In 5 Werktagen, als PDF</li>
-      </ul>
     </div>
-  </div>
-</section>
-
-<!-- CHECK VS BAUPLAN -->
-<section style="padding-top:0">
-  <div class="wrap">
-    <h2>Check oder Bauplan?</h2>
+    <h3 style="font-size:22px;margin:34px 0 10px">Und was kann der kostenlose Check nicht?</h3>
     <p class="lead" style="margin-bottom:22px">Der Check sagt dir, <strong>was</strong> fehlt. Der Bauplan sagt dir, <strong>wie</strong> du es behebst – und ich erledige das Google-Profil gleich mit.</p>
     <table class="vs">
       <thead><tr><th></th><th>Kostenloser Check</th><th class="hl">Der Bauplan</th></tr></thead>
@@ -422,10 +408,7 @@
         <tr><td>Preis</td><td>kostenlos</td><td class="hl"><strong>249 €</strong>, Zahlung nach Lieferung</td></tr>
         <tr><td>Was du erfährst</td><td>Die 5 wichtigsten Punkte, was fehlt</td><td class="hl">Alle Baustellen, nach Wichtigkeit sortiert</td></tr>
         <tr><td>Wie du es behebst</td><td>–</td><td class="hl">Für jeden Punkt die fertige Lösung und Texte zum Kopieren</td></tr>
-        <tr><td>Kundenblick</td><td>–</td><td class="hl">Warum Google, Maps und ChatGPT andere statt dir zeigen</td></tr>
         <tr><td>Google-Profil</td><td>–</td><td class="hl">Trag ich dir ein (per Einladung, ohne Passwort)</td></tr>
-        <tr><td>Für deinen Webdesigner</td><td>–</td><td class="hl">Liste zum Weiterleiten, mit Aufwand je Punkt</td></tr>
-        <tr><td>Abnahme + 14 Tage Rückfragen</td><td>–</td><td class="hl">✓</td></tr>
         <tr><td>Form</td><td>Kurze Nachricht</td><td class="hl">PDF, ca. 8–10 Seiten</td></tr>
       </tbody>
     </table>
@@ -451,17 +434,6 @@
     <div class="honest">
       <h2 style="margin-bottom:14px">Noch keine Website? <span class="lime">Dann erst recht.</span></h2>
       <p>Ein vollständiges Google-Profil bringt schon Anfragen. Ohne Website bekommst du zum gleichen Preis: den Kundenblick, dein Google-Profil (ich trag es ein oder du machst es mit Anleitung), die Bauliste, was deine künftige Website können muss – und die Abnahme.</p>
-    </div>
-  </div>
-</section>
-
-<!-- RECHNUNG -->
-<section style="padding-top:0">
-  <div class="wrap">
-    <div class="check">
-      <h2>Lohnt sich das?</h2>
-      <p style="font-size:18px">Ein einziger neuer Auftrag ist für die meisten Betriebe mehr wert als 249 €. Ich kann dir keinen Auftrag versprechen – aber ich sag dir genau, woran es gerade hängt. Und du zahlst erst, wenn du gesehen hast, was drinsteht.</p>
-      <a class="btn" href="https://wa.me/491755702816?text=BAUPLAN%20(Website)" target="_blank" rel="noopener">Jetzt starten</a>
     </div>
   </div>
 </section>
@@ -525,7 +497,7 @@
       <a class="btn btn-primary" href="https://wa.me/491755702816?text=BAUPLAN%20(Website)" target="_blank" rel="noopener">Jetzt starten</a>
       <a class="btn btn-secondary" href="https://wa.me/491755702816?text=CHECK%20(Website)" target="_blank" rel="noopener">Erst kostenlos prüfen lassen</a>
     </div>
-    <p class="micro" style="text-align:center">Name und Ort schicken, fertig. <strong>Du zahlst erst, wenn du deinen Bauplan hast.</strong></p>
+    <p class="micro" style="text-align:center">Name und Ort schicken, fertig.</p>
   </div>
 </section>
 
