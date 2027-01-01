@@ -1076,6 +1076,9 @@
     .check-btn-ig svg { fill: #C8E63A; }
     .check-btn-wa { background: #25D366; color: #0F1A2E; }
     .check-btn-wa svg { fill: #0F1A2E; }
+    .hero .check-btn-ig, .benefits .check-btn-ig, .diff .check-btn-ig { border: 1.5px solid #C8E63A; }
+    .hero .check-btns { justify-content: center; }
+    @media (max-width: 480px) { .nav-link[href="/ueber-mich/"], .nav-link[href="#faq"] { display: none; } }
     .benefits { padding-top: clamp(56px, 9vw, 90px); }
     .benefits-sub { font-size: clamp(15px, 3vw, 17px); color: var(--white-70); margin-top: 14px; }
     .benefit-card a { color: var(--lime); text-decoration: underline; text-underline-offset: 3px; }
@@ -1119,33 +1122,24 @@
     <div class="orb orb-1" aria-hidden="true"></div>
 
 <h1 id="hero-heading">
-      <span class="hero-kicker">Für Handwerker bundesweit – aus Stuttgart</span>
-      <span class="accent" id="hero-accent">Mehr Anfragen</span> über Google –<br>
-      ohne Werbebudget.
+      <span class="hero-kicker">Für Handwerker in ganz Deutschland</span>
+      Deine Kunden googeln –<br>
+      und landen bei der <span class="accent" id="hero-accent">Konkurrenz?</span>
     </h1>
 
     <p class="hero-sub">
-      Ich verkauf dir keine Website und keine Werbung.<br>
-      Ich sag dir, warum sich keiner meldet – und was du änderst.
+      Ich sag dir kostenlos, woran's liegt: 5 Befunde zu deinem Google-Profil und deiner Website.<br>
+      In 2 Werktagen, schriftlich, ohne Anruf.
     </p>
-      <a href="#kontakt" class="hero-cta-btn">Kostenlosen Sichtbarkeits-Check starten ↓</a>
-      <p style="margin-top:14px;font-size:14px;color:rgba(255,255,255,0.7);">Oder direkt: <a class="textlink" href="/bauplan/">Der Bauplan – 249 €, du zahlst erst nach Lieferung →</a></p>
-
-    <div class="hero-chips" role="list">
-
-      <div class="chip" role="listitem">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-        Alles schriftlich – kein Termin nötig
+      <div class="check-btns" style="justify-content:center">
+        <a class="check-btn check-btn-wa" href="https://wa.me/491755702816?text=CHECK%20(Website)" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.116 1.523 5.847L.057 23.882l6.19-1.424A11.94 11.94 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.894a9.876 9.876 0 0 1-5.031-1.377l-.361-.214-3.741.981.998-3.648-.235-.374A9.865 9.865 0 0 1 2.106 12C2.106 6.533 6.533 2.106 12 2.106c5.468 0 9.894 4.427 9.894 9.894 0 5.468-4.426 9.894-9.894 9.894z"/></svg>CHECK per WhatsApp</a>
+        <a class="check-btn check-btn-ig" href="https://ig.me/m/handwerk.auffindbar" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>CHECK per Instagram</a>
       </div>
-      <div class="chip" role="listitem">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-        Kein Werbebudget nötig
-      </div>
-    </div>
+      <p style="margin-top:16px;font-size:13px;color:rgba(255,255,255,0.6);">Kostenlos · kein Anruf · keine Zugangsdaten · kein Verkaufsgespräch</p>
 
-    <div class="scroll-hint" aria-hidden="true">
-      <span>Mehr erfahren</span>
-      <div class="scroll-bar"></div>
+    <div class="hero-trust" style="display:flex;align-items:center;justify-content:center;gap:14px;margin-top:34px;">
+      <img src="/images/franziska-lachend.jpg" alt="Franziska Marschall" width="56" height="56" style="width:56px;height:56px;border-radius:50%;object-fit:cover;border:2px solid #C8E63A;">
+      <p style="text-align:left;font-size:13.5px;line-height:1.5;color:rgba(255,255,255,0.75);margin:0;"><strong style="color:#fff;">Franziska Marschall</strong><br>6+ Jahre lokale Sichtbarkeit · angefangen beim Telefonbuch-Verlag</p>
     </div>
   </section>
 
@@ -1167,37 +1161,51 @@
       <p class="kdd-cta-text reveal">Erkennst du dich wieder? Schreib mir <strong>CHECK</strong> – ich schau kostenlos drauf.</p>
       <div class="check-btns">
         <a class="check-btn check-btn-ig" href="https://ig.me/m/handwerk.auffindbar" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>CHECK per Instagram</a>
-        <a class="check-btn check-btn-wa" href="https://wa.me/491755702816?text=CHECK" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.116 1.523 5.847L.057 23.882l6.19-1.424A11.94 11.94 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.894a9.876 9.876 0 0 1-5.031-1.377l-.361-.214-3.741.981.998-3.648-.235-.374A9.865 9.865 0 0 1 2.106 12C2.106 6.533 6.533 2.106 12 2.106c5.468 0 9.894 4.427 9.894 9.894 0 5.468-4.426 9.894-9.894 9.894z"/></svg>CHECK per WhatsApp</a>
+        <a class="check-btn check-btn-wa" href="https://wa.me/491755702816?text=CHECK%20(Website)" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.116 1.523 5.847L.057 23.882l6.19-1.424A11.94 11.94 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.894a9.876 9.876 0 0 1-5.031-1.377l-.361-.214-3.741.981.998-3.648-.235-.374A9.865 9.865 0 0 1 2.106 12C2.106 6.533 6.533 2.106 12 2.106c5.468 0 9.894 4.427 9.894 9.894 0 5.468-4.426 9.894-9.894 9.894z"/></svg>CHECK per WhatsApp</a>
       </div>
     </div>
   </section>
 
-  <section class="benefits" aria-labelledby="benefits-heading">
+  <section class="benefits" id="befunde" aria-labelledby="befunde-heading">
     <div class="benefits-inner">
       <div class="benefits-head">
-        <div class="eyebrow" style="justify-content:center;">Worauf es ankommt</div>
-        <h2 id="benefits-heading" class="benefits-headline">Gefunden. Überzeugt. <span class="lime">Angefragt.</span></h2>
-        <p class="benefits-sub">Sichtbarkeit ist nur der erste Schritt. Das Ziel ist die Anfrage.</p>
+        <div class="eyebrow" style="justify-content:center;">Der kostenlose Check</div>
+        <h2 id="befunde-heading" class="benefits-headline">So sehen deine <span class="lime">Befunde</span> aus.</h2>
+        <p class="benefits-sub">Keine Fachbegriffe, kein Bericht mit 40 Seiten. Was fehlt und was es dich kostet – in 5 Punkten. (Beispiele)</p>
       </div>
       <div class="benefits-grid">
-        <div class="benefit-card reveal">
-          <div class="benefit-icon"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></div>
-          <h3>Gefunden</h3>
-          <p>Wer „Gewerk + Ort“ googelt, muss dich sehen: in der Karte, in der Suche und bei ChatGPT &amp; Co. <a href="/google-unternehmensprofil-handwerker/">So füllst du dein Google-Profil richtig aus →</a></p>
-        </div>
-        <div class="benefit-card reveal">
-          <div class="benefit-icon"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
-          <h3>Überzeugt</h3>
-          <p>Bewertungen, echte Projektfotos, eine klare Startseite. In Sekunden entscheidet der Kunde, ob er dir vertraut. <a href="/google-bewertungen-handwerker/">So bekommst du mehr Bewertungen →</a></p>
-        </div>
-        <div class="benefit-card reveal">
-          <div class="benefit-icon"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
-          <h3>Angefragt</h3>
-          <p>Nummer mit einem Tipp, WhatsApp, ein kurzes Formular. Wer suchen muss, wie er dich erreicht, meldet sich beim Nächsten. <a href="/handwerker-website/">Die häufigsten Website-Lücken →</a></p>
-        </div>
+        <div class="benefit-card reveal"><h3>„Auf deiner Startseite steht nirgends, wo du arbeitest.“</h3><p>Bei „Maler + dein Ort“ zeigt Google dich deshalb kaum.</p></div>
+        <div class="benefit-card reveal"><h3>„In deinem Google-Profil fehlen deine Leistungen.“</h3><p>Wer nach „Badsanierung“ sucht, findet die anderen – obwohl du genau das machst.</p></div>
+        <div class="benefit-card reveal"><h3>„Deine Nummer lässt sich am Handy nicht antippen.“</h3><p>Wer unterwegs sucht, meldet sich beim Nächsten.</p></div>
+      </div>
+      <p class="kdd-cta-text" style="text-align:center;margin-top:30px;color:#fff;">Wie sieht's bei dir aus? Schreib mir <strong>CHECK</strong>.</p>
+      <div class="check-btns" style="justify-content:center">
+        <a class="check-btn check-btn-wa" href="https://wa.me/491755702816?text=CHECK%20(Website)" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.116 1.523 5.847L.057 23.882l6.19-1.424A11.94 11.94 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.894a9.876 9.876 0 0 1-5.031-1.377l-.361-.214-3.741.981.998-3.648-.235-.374A9.865 9.865 0 0 1 2.106 12C2.106 6.533 6.533 2.106 12 2.106c5.468 0 9.894 4.427 9.894 9.894 0 5.468-4.426 9.894-9.894 9.894z"/></svg>CHECK per WhatsApp</a>
+        <a class="check-btn check-btn-ig" href="https://ig.me/m/handwerk.auffindbar" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>CHECK per Instagram</a>
       </div>
     </div>
   </section>
+
+  <section class="diff" aria-labelledby="nomust-heading">
+    <div class="diff-inner">
+      <div class="eyebrow reveal">Ohne Haken</div>
+      <h2 id="nomust-heading" class="diff-headline reveal">Was du <span class="lime">nicht</span> musst.</h2>
+      <div class="diff-grid">
+        <div class="diff-item reveal"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg><div><strong>Nicht telefonieren</strong><span>Alles per Nachricht. Du liest es abends in Ruhe.</span></div></div>
+        <div class="diff-item reveal"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg><div><strong>Keine Zugangsdaten rausgeben</strong><span>Ich schau mir an, was deine Kunden auch sehen. Mehr brauche ich nicht.</span></div></div>
+        <div class="diff-item reveal"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg><div><strong>Nichts bezahlen</strong><span>Der Check ist kostenlos. Ohne Haken, ohne Kleingedrucktes.</span></div></div>
+        <div class="diff-item reveal"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg><div><strong>Dir kein Verkaufsgespräch anhören</strong><span>Du bekommst die Befunde. Ob du mehr willst, entscheidest du.</span></div></div>
+        <div class="diff-item reveal"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg><div><strong>Deine Website nicht neu machen</strong><span>Meistens fehlen ein paar Dinge. Dein Webdesigner baut sie ein, ich nehm ihm nichts weg.</span></div></div>
+      </div>
+      <div class="check-btns">
+        <a class="check-btn check-btn-wa" href="https://wa.me/491755702816?text=CHECK%20(Website)" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.116 1.523 5.847L.057 23.882l6.19-1.424A11.94 11.94 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.894a9.876 9.876 0 0 1-5.031-1.377l-.361-.214-3.741.981.998-3.648-.235-.374A9.865 9.865 0 0 1 2.106 12C2.106 6.533 6.533 2.106 12 2.106c5.468 0 9.894 4.427 9.894 9.894 0 5.468-4.426 9.894-9.894 9.894z"/></svg>CHECK per WhatsApp</a>
+        <a class="check-btn check-btn-ig" href="https://ig.me/m/handwerk.auffindbar" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>CHECK per Instagram</a>
+      </div>
+    </div>
+  </section>
+
+
+  
 
 
 
@@ -1223,6 +1231,7 @@
         </div>
       </div>
       <p style="text-align:center;margin-top:28px;"><a href="/bauplan/" class="hero-cta-btn">Alles zum Bauplan →</a></p>
+      <p style="text-align:center;margin-top:12px;font-size:13.5px;color:rgba(255,255,255,0.65);">249 € · du zahlst erst nach Lieferung · mit oder ohne Website</p>
     </div>
   </section>
 
@@ -1231,22 +1240,7 @@
 
   <!-- BENEFITS -->
 
-  <section class="audience" aria-labelledby="audience-heading">
-    <div class="audience-inner">
-      <div class="audience-head">
-        <div class="eyebrow reveal" style="justify-content:center;">Für wen</div>
-        <h2 id="audience-heading" class="audience-headline reveal">Für wen ich <span class="lime">arbeite.</span></h2>
-      </div>
-      <div class="gewerk-pills reveal">
-        <a class="gewerk-pill" href="/seo-fuer-elektriker/">Elektriker →</a>
-        <a class="gewerk-pill" href="/seo-fuer-sanitaer-heizung/">Sanitär &amp; Heizung →</a>
-        <a class="gewerk-pill" href="/seo-fuer-dachdecker/">Dachdecker →</a>
-        <a class="gewerk-pill" href="/seo-fuer-maler/">Maler &amp; Lackierer →</a>
-        <a class="gewerk-pill" href="/seo-fuer-galabau/">Garten- &amp; Landschaftsbau →</a>
-      </div>
-      <p class="gewerk-note reveal">Dein Gewerk ist nicht dabei? Bei Google gelten dieselben Regeln. Aus Stuttgart oder Umgebung? <a class="textlink" href="/seo-fuer-handwerker-stuttgart/">Zur Stuttgart-Seite →</a></p>
-    </div>
-  </section>
+  
 
 
   <!-- FAQ -->
@@ -1339,7 +1333,7 @@
   <section style="position:relative;z-index:1;padding:clamp(56px,9vw,90px) 20px clamp(60px,10vw,100px);" id="kontakt">
     <div style="max-width:920px;margin:0 auto;">
       <div style="font-size:11px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#C8E63A;display:flex;align-items:center;gap:10px;margin-bottom:16px;"><span style="width:20px;height:1px;background:#C8E63A;display:inline-block;"></span>Kontakt</div>
-      <h2 style="font-size:clamp(24px,4.5vw,38px);font-weight:800;letter-spacing:-0.03em;margin-bottom:20px;">Kostenloser <span style="color:#C8E63A;">Sichtbarkeits-Check.</span><br>Meld dich – ich antworte schnell.</h2>
+      <h2 style="font-size:clamp(24px,4.5vw,38px);font-weight:800;letter-spacing:-0.03em;margin-bottom:20px;">Schreib mir <span style="color:#C8E63A;">CHECK.</span><br>In 2 Werktagen weißt du, woran's liegt.</h2>
       <p style="font-size:clamp(14px,3vw,16px);color:rgba(255,255,255,0.7);line-height:1.7;max-width:600px;margin-bottom:32px;">So läuft's: Schreib mir <strong>CHECK</strong> per Instagram oder WhatsApp, dazu den Namen deines Betriebs, deine Website und deinen Ort. Ich schau mir dein Google-Profil und deine Website an und schick dir innerhalb von 2 Werktagen 5 konkrete Befunde – Dinge, die dich gerade Anfragen kosten. Kostenlos, unverbindlich, kein Verkaufsgespräch.</p>
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;">
 
@@ -1356,7 +1350,7 @@
           </div>
         </a>
 
-        <a href="https://wa.me/491755702816?text=CHECK"
+        <a href="https://wa.me/491755702816?text=CHECK%20(Website)"
            target="_blank" rel="noopener"
            style="display:flex;align-items:center;gap:16px;padding:24px 28px;background:rgba(37,211,102,0.08);border:1px solid rgba(37,211,102,0.25);border-radius:16px;text-decoration:none;transition:transform 0.25s,border-color 0.25s;"
            onmouseover="this.style.transform='translateY(-3px)';this.style.borderColor='rgba(37,211,102,0.5)'"
@@ -1477,6 +1471,50 @@
         </div>
 
       </div>
+    </div>
+  </section>
+
+  <section class="benefits" aria-labelledby="benefits-heading">
+    <div class="benefits-inner">
+      <div class="benefits-head">
+        <div class="eyebrow" style="justify-content:center;">Worauf es ankommt</div>
+        <h2 id="benefits-heading" class="benefits-headline">Gefunden. Überzeugt. <span class="lime">Angefragt.</span></h2>
+        <p class="benefits-sub">Sichtbarkeit ist nur der erste Schritt. Das Ziel ist die Anfrage.</p>
+      </div>
+      <div class="benefits-grid">
+        <div class="benefit-card reveal">
+          <div class="benefit-icon"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></div>
+          <h3>Gefunden</h3>
+          <p>Wer „Gewerk + Ort“ googelt, muss dich sehen: in der Karte, in der Suche und bei ChatGPT &amp; Co. <a href="/google-unternehmensprofil-handwerker/">So füllst du dein Google-Profil richtig aus →</a></p>
+        </div>
+        <div class="benefit-card reveal">
+          <div class="benefit-icon"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+          <h3>Überzeugt</h3>
+          <p>Bewertungen, echte Projektfotos, eine klare Startseite. In Sekunden entscheidet der Kunde, ob er dir vertraut. <a href="/google-bewertungen-handwerker/">So bekommst du mehr Bewertungen →</a></p>
+        </div>
+        <div class="benefit-card reveal">
+          <div class="benefit-icon"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+          <h3>Angefragt</h3>
+          <p>Nummer mit einem Tipp, WhatsApp, ein kurzes Formular. Wer suchen muss, wie er dich erreicht, meldet sich beim Nächsten. <a href="/handwerker-website/">Die häufigsten Website-Lücken →</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="audience" aria-labelledby="audience-heading">
+    <div class="audience-inner">
+      <div class="audience-head">
+        <div class="eyebrow reveal" style="justify-content:center;">Für wen</div>
+        <h2 id="audience-heading" class="audience-headline reveal">Für wen ich <span class="lime">arbeite.</span></h2>
+      </div>
+      <div class="gewerk-pills reveal">
+        <a class="gewerk-pill" href="/seo-fuer-elektriker/">Elektriker →</a>
+        <a class="gewerk-pill" href="/seo-fuer-sanitaer-heizung/">Sanitär &amp; Heizung →</a>
+        <a class="gewerk-pill" href="/seo-fuer-dachdecker/">Dachdecker →</a>
+        <a class="gewerk-pill" href="/seo-fuer-maler/">Maler &amp; Lackierer →</a>
+        <a class="gewerk-pill" href="/seo-fuer-galabau/">Garten- &amp; Landschaftsbau →</a>
+      </div>
+      <p class="gewerk-note reveal">Dein Gewerk ist nicht dabei? Bei Google gelten dieselben Regeln. Aus Stuttgart oder Umgebung? <a class="textlink" href="/seo-fuer-handwerker-stuttgart/">Zur Stuttgart-Seite →</a></p>
     </div>
   </section>
 
@@ -1611,7 +1649,7 @@
   </script>
 
   <!-- WHATSAPP FLOAT -->
-  <a href="https://wa.me/491755702816?text=CHECK" 
+  <a href="https://wa.me/491755702816?text=CHECK%20(Website)" 
      class="wa-float" 
      target="_blank" rel="noopener"
      aria-label="Auf WhatsApp schreiben">
