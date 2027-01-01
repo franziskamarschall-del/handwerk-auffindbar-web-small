@@ -1,4 +1,4 @@
-<!-- BUILD-MARKER: v7-bauplan-01-01-2027 -->
+<!-- BUILD-MARKER: v8-kundensuche-01-01-2027 -->
 <!DOCTYPE html>
 <html lang="de">
 <head>
@@ -276,7 +276,7 @@
     }
     .footer-pill:hover, .footer-pill:focus-visible { color: var(--lime); border-color: rgba(200,230,58,0.4); }
     .wa-float { transition: transform 0.25s ease, box-shadow 0.25s ease, opacity 0.25s ease; }
-    .wa-float.hide { opacity: 0; pointer-events: none; transform: translateY(12px); }
+    .wa-float.hide { opacity: 0; visibility: hidden; pointer-events: none; transform: translateY(12px); }
     .audience-card { position: relative; }
     .audience-card h3 a::after { content: ''; position: absolute; inset: 0; border-radius: inherit; }
     .audience-card h3 a:focus-visible { outline: none; }
@@ -1076,6 +1076,56 @@
     .check-btn-ig svg { fill: #C8E63A; }
     .check-btn-wa { background: #25D366; color: #0F1A2E; }
     .check-btn-wa svg { fill: #0F1A2E; }
+
+    /* Startbereich Kundensuche */
+    .ks{background:#0F1A2E;color:#fff;padding:120px 24px 72px;overflow:hidden}
+    .ks-inner{max-width:1136px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) 400px;column-gap:72px;grid-template-areas:"kick phone" "h1 phone" "sub phone" "cta phone" "trust phone";align-content:center;grid-template-rows:auto auto auto auto 1fr}
+    .ks-kicker{grid-area:kick;font-weight:500;font-size:17px;margin:40px 0 18px}
+    .ks-h1{grid-area:h1;margin:0 0 24px;font-weight:700;font-size:60px;line-height:1.1;letter-spacing:-.03em;color:#fff}
+    .ks-h1 span{color:#C8E63A}
+    .ks-sub{grid-area:sub;margin:0 0 34px;max-width:470px;font-size:18px;line-height:1.6;color:#fff}
+    .ks-m{display:none}
+    .ks-cta{grid-area:cta;display:flex;align-items:center;gap:26px;margin-bottom:48px}
+    .ks-btn{background:#C8E63A;color:#1A2B4A;font-weight:700;font-size:18px;padding:17px 32px;border-radius:999px;text-decoration:none;transition:transform .2s,box-shadow .2s}
+    .ks-btn:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(200,230,58,.3)}
+    .ks-ig{color:#fff;font-weight:500;font-size:17px;padding:12px 0;text-decoration:underline;text-underline-offset:5px}
+    .ks-trust{grid-area:trust;display:flex;align-items:center;gap:14px;font-size:15px;line-height:1.45;color:#fff;align-self:start}
+    .ks-trust img{width:56px;height:56px;border-radius:50%;object-fit:cover;object-position:50% 22%}
+    .ks-phone{grid-area:phone;align-self:start;background:#fff;border:10px solid #2C3E5F;border-radius:48px;padding:30px 22px;display:flex;flex-direction:column;gap:16px;min-height:600px}
+    .ks-search{width:100%;background:#fff;font-family:inherit;text-align:left;cursor:pointer;display:flex;align-items:center;gap:12px;border:1px solid #C9CFD9;border-radius:999px;padding:13px 20px;font-size:17px;color:#1A2B4A}
+    .ks-map{display:block;border-radius:14px;background:#E8ECF2}
+    .ks-row{display:flex;align-items:center;gap:14px;padding:12px 4px;border-bottom:1px solid #E3E7ED}
+    .ks-rowtxt{flex:1}
+    .ks-name{font-weight:600;font-size:16px;color:#1A2B4A}
+    .ks-meta{font-size:14px;color:#5A6579}
+    .ks-call{width:40px;height:40px;border-radius:50%;background:#E8ECF2;display:flex;align-items:center;justify-content:center;flex:none}
+    .ks-sl{background:#C8E63A;color:#1A2B4A;border-radius:14px;padding:18px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+    .ks-sl strong{font-size:19px}.ks-sl span{font-weight:600;font-size:15px}
+    .ks-note{font-size:13px;color:#5A6579;text-align:center}
+    .ks-tx{animation:ksTx .9s steps(18) .5s both}
+    .ks-r1{animation:ksR .35s ease-out 1.6s both}.ks-r2{animation:ksR .35s ease-out 1.85s both}.ks-r3{animation:ksR .35s ease-out 2.1s both}
+    .ks-sl{animation:ksSl .5s cubic-bezier(.2,1.5,.4,1) 2.9s both}
+    @keyframes ksTx{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+    @keyframes ksR{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+    @keyframes ksSl{from{opacity:0;transform:scale(.82)}to{opacity:1;transform:none}}
+    @media (prefers-reduced-motion:reduce){.ks-tx,.ks-r1,.ks-r2,.ks-r3,.ks-sl{animation:none}}
+    @media (max-width:1100px){.ks-inner{grid-template-columns:minmax(0,1fr) 360px;column-gap:44px}.ks-h1{font-size:48px}}
+    @media (max-width:900px){
+      .ks{padding:100px 20px 56px}
+      .ks-inner{max-width:560px;grid-template-columns:1fr;grid-template-areas:"h1" "phone" "sub" "cta" "trust";grid-template-rows:none;row-gap:26px}
+      .ks-kicker{display:none}
+      .ks-h1{font-size:clamp(32px,8vw,44px);line-height:1.14;margin:0}
+      .ks-phone{border:0;border-radius:24px;padding:18px 16px;gap:10px;min-height:0}
+      .ks-map{display:none}
+      .ks-search{padding:10px 20px}
+      .ks-row{padding:9px 4px}
+      .ks-sl{padding:14px 20px}
+      .ks-sub{margin:0;font-size:16px;line-height:1.55;max-width:none}
+      .ks-d{display:none}.ks-m{display:inline}
+      .ks-cta{flex-direction:column;align-items:stretch;gap:0;margin:0}
+      .ks-btn{text-align:center;padding:16px}
+      .ks-ig{text-align:center;font-size:16px}
+    }
     .hero .check-btn-ig, .benefits .check-btn-ig, .diff .check-btn-ig { border: 1.5px solid #C8E63A; }
     .hero .check-btns { justify-content: center; }
     @media (max-width: 480px) { .nav-link[href="/ueber-mich/"], .nav-link[href="#faq"] { display: none; } }
@@ -1118,28 +1168,20 @@
 
   <!-- HERO -->
   <main>
-  <section class="hero" aria-labelledby="hero-heading">
-    <div class="orb orb-1" aria-hidden="true"></div>
-
-<h1 id="hero-heading">
-      <span class="hero-kicker">Für Handwerker in ganz Deutschland</span>
-      Deine Kunden googeln –<br>
-      und landen bei der <span class="accent" id="hero-accent">Konkurrenz?</span>
-    </h1>
-
-    <p class="hero-sub">
-      Ich sag dir kostenlos, woran's liegt: 5 Befunde zu deinem Google-Profil und deiner Website.<br>
-      In 2 Werktagen, schriftlich, ohne Anruf.
-    </p>
-      <div class="check-btns" style="justify-content:center">
-        <a class="check-btn check-btn-wa" href="https://wa.me/491755702816?text=CHECK%20(Website)" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.116 1.523 5.847L.057 23.882l6.19-1.424A11.94 11.94 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.894a9.876 9.876 0 0 1-5.031-1.377l-.361-.214-3.741.981.998-3.648-.235-.374A9.865 9.865 0 0 1 2.106 12C2.106 6.533 6.533 2.106 12 2.106c5.468 0 9.894 4.427 9.894 9.894 0 5.468-4.426 9.894-9.894 9.894z"/></svg>CHECK per WhatsApp</a>
-        <a class="check-btn check-btn-ig" href="https://ig.me/m/handwerk.auffindbar" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>CHECK per Instagram</a>
+  <section class="ks" aria-labelledby="hero-heading">
+    <div class="ks-inner">
+      <div class="ks-kicker">Für Handwerker in ganz Deutschland</div>
+      <h1 id="hero-heading" class="ks-h1">Dein Kunde googelt.<br><span>Und wo bist du?</span></h1>
+      <div class="ks-phone">
+        <button type="button" class="ks-search" onclick="this.closest('.ks').getAnimations({subtree:true}).forEach(function(a){a.currentTime=0;a.play()})" aria-label="Maler in der Nähe, Suche noch einmal abspielen"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5A6579" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><span class="ks-tx">Maler in der Nähe</span></button>
+        <svg class="ks-map" width="100%" height="120" viewBox="0 0 352 120" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Karte mit drei Betrieben"><g stroke="#FFFFFF" stroke-width="9" fill="none"><path d="M-10 84L140 50 362 76"/><path d="M84 -10L120 130"/><path d="M236 -10L214 130"/></g><path d="M-10 22C60 40 90 6 160 18S280 34 362 8" stroke="#CBD6E6" stroke-width="12" fill="none"/><g fill="#5A6579"><path class="ks-r1" d="M62 62c-9-11-13-16-13-23a13 13 0 0126 0c0 7-4 12-13 23z"/><path class="ks-r2" d="M168 46c-9-11-13-16-13-23a13 13 0 0126 0c0 7-4 12-13 23z"/><path class="ks-r3" d="M284 92c-9-11-13-16-13-23a13 13 0 0126 0c0 7-4 12-13 23z"/></g><g fill="#E8ECF2"><circle class="ks-r1" cx="62" cy="39" r="5"/><circle class="ks-r2" cx="168" cy="23" r="5"/><circle class="ks-r3" cx="284" cy="69" r="5"/></g></svg>
+        <div class="ks-list"><div class="ks-row ks-r1"><div class="ks-rowtxt"><div class="ks-name">Maler Mustermann</div><div class="ks-meta">4,9 ★ · 87 Bewertungen</div></div><div class="ks-call"><svg width="18" height="18" viewBox="0 0 24 24" fill="#5A6579" aria-hidden="true"><path d="M6.6 2.5l3 5-2 2.4c1.2 2.7 3.8 5.3 6.5 6.5l2.4-2 5 3c-.4 2.6-2.2 4.1-4.5 4.1C9.5 21.5 2.5 14.5 2.5 7c0-2.3 1.5-4.1 4.1-4.5z"/></svg></div></div><div class="ks-row ks-r2"><div class="ks-rowtxt"><div class="ks-name">Malerbetrieb Beispiel</div><div class="ks-meta">4,7 ★ · 52 Bewertungen</div></div><div class="ks-call"><svg width="18" height="18" viewBox="0 0 24 24" fill="#5A6579" aria-hidden="true"><path d="M6.6 2.5l3 5-2 2.4c1.2 2.7 3.8 5.3 6.5 6.5l2.4-2 5 3c-.4 2.6-2.2 4.1-4.5 4.1C9.5 21.5 2.5 14.5 2.5 7c0-2.3 1.5-4.1 4.1-4.5z"/></svg></div></div><div class="ks-row ks-r3"><div class="ks-rowtxt"><div class="ks-name">Farben Musterfrau</div><div class="ks-meta">4,6 ★ · 31 Bewertungen</div></div><div class="ks-call"><svg width="18" height="18" viewBox="0 0 24 24" fill="#5A6579" aria-hidden="true"><path d="M6.6 2.5l3 5-2 2.4c1.2 2.7 3.8 5.3 6.5 6.5l2.4-2 5 3c-.4 2.6-2.2 4.1-4.5 4.1C9.5 21.5 2.5 14.5 2.5 7c0-2.3 1.5-4.1 4.1-4.5z"/></svg></div></div></div>
+        <div class="ks-sl"><strong>Dein Betrieb?</strong><span>nicht dabei</span></div>
+        <div class="ks-note">Beispielsuche · Betriebe erfunden</div>
       </div>
-      <p style="margin-top:16px;font-size:13px;color:rgba(255,255,255,0.6);">Kostenlos · kein Anruf · keine Zugangsdaten · kein Verkaufsgespräch</p>
-
-    <div class="hero-trust" style="display:flex;align-items:center;justify-content:center;gap:14px;margin-top:34px;">
-      <img src="/images/franziska-lachend.jpg" alt="Franziska Marschall" width="56" height="56" style="width:56px;height:56px;border-radius:50%;object-fit:cover;border:2px solid #C8E63A;">
-      <p style="text-align:left;font-size:13.5px;line-height:1.5;color:rgba(255,255,255,0.75);margin:0;"><strong style="color:#fff;">Franziska Marschall</strong><br>6+ Jahre lokale Sichtbarkeit · angefangen beim Telefonbuch-Verlag</p>
+      <p class="ks-sub"><span class="ks-d">Ich sag dir kostenlos, warum andere vor dir stehen: 5 Befunde zu deinem Google-Profil und deiner Website. Schriftlich, ohne Anruf.</span><span class="ks-m">Ich sag dir kostenlos, warum andere vor dir stehen. 5 Befunde, schriftlich, ohne Anruf.</span></p>
+      <div class="ks-cta"><a class="ks-btn" href="https://wa.me/491755702816?text=CHECK%20(Website)" target="_blank" rel="noopener">CHECK per WhatsApp</a><a class="ks-ig" href="https://ig.me/m/handwerk.auffindbar" target="_blank" rel="noopener">oder Instagram</a></div>
+      <div class="ks-trust"><img src="/images/franziska-lachend.jpg" alt="Franziska Marschall" width="56" height="56"><div><strong>Franziska Marschall</strong><br>Angefangen beim Telefonbuch-Verlag</div></div>
     </div>
   </section>
 
@@ -1660,18 +1702,14 @@
 
   <script>
     (function () {
-      var wa = document.querySelector('.wa-float'), k = document.getElementById('kontakt');
-      if (!wa || !k || !('IntersectionObserver' in window)) return;
-      new IntersectionObserver(function (e) { wa.classList.toggle('hide', e[0].isIntersecting); }, { threshold: 0.15 }).observe(k);
+      var wa = document.querySelector('.wa-float'), k = document.getElementById('kontakt'), h = document.querySelector('.ks');
+      if (!wa || !('IntersectionObserver' in window)) return;
+      var st = { ks: !!h, k: false };
+      function upd() { wa.classList.toggle('hide', st.ks || st.k); }
+      upd();
+      if (h) new IntersectionObserver(function (e) { st.ks = e[0].isIntersecting; upd(); }, { threshold: 0 }).observe(h);
+      if (k) new IntersectionObserver(function (e) { st.k = e[0].isIntersecting; upd(); }, { threshold: 0.15 }).observe(k);
     })();
-  </script>
-  <script>
-    setTimeout(function () {
-      var accent = document.getElementById('hero-accent');
-      var heading = document.getElementById('hero-heading');
-      if (accent) accent.classList.add('hit');
-      if (heading) heading.classList.add('shake');
-    }, 900);
   </script>
 </body>
 </html>
