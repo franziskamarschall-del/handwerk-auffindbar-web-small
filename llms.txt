@@ -12,9 +12,10 @@
 - KI-Auffindbarkeit (ChatGPT, Perplexity, Gemini)
 
 ## Seiten
-- [SEO für Handwerker – Leitfaden](https://handwerk-auffindbar-machen.de/seo-fuer-handwerker/): Der komplette Überblick: gefunden werden, Selbstcheck, Warnsignale
+- [Als Handwerker bei Google gefunden werden – Leitfaden](https://handwerk-auffindbar-machen.de/seo-fuer-handwerker/): Der komplette Überblick: Ursachen, Seite 1, Selbstcheck, Warnsignale
 - [Startseite](https://handwerk-auffindbar-machen.de/): Überblick: Gefunden. Überzeugt. Angefragt.
 - [Kostenloser Sichtbarkeits-Check](https://handwerk-auffindbar-machen.de/check/): 5 Befunde zu Website und Google-Profil, schriftlich per Instagram oder WhatsApp, in 2 Werktagen
+- [Der Bauplan](https://handwerk-auffindbar-machen.de/bauplan/): Google-Profil eintragen lassen und Website prüfen, mit fertigen Texten für den Webdesigner. 249 € Festpreis, Zahlung nach Lieferung
 - [KI-Sichtbarkeit für Handwerker](https://handwerk-auffindbar-machen.de/ki-sichtbarkeit-handwerk/): Wie Betriebe von ChatGPT, Perplexity & Co. empfohlen werden
 - [Über Franziska Marschall](https://handwerk-auffindbar-machen.de/ueber-mich/): Hintergrund, Arbeitsweise, Beweise
 - [Website-Quick-Wins für Handwerker](https://handwerk-auffindbar-machen.de/handwerker-website/): 7 Verbesserungen ohne Relaunch und ohne Agentur
@@ -29,7 +30,6 @@
 - [Blog](https://handwerk-auffindbar-machen.de/blog/): Kurze, konkrete Beiträge zu lokaler Sichtbarkeit
 - [Welche Handwerker empfiehlt ChatGPT? Test in 4 Städten](https://handwerk-auffindbar-machen.de/blog/chatgpt-empfiehlt-handwerker-test/): 13 Empfehlungen im Vergleich mit Google Maps (Dezember 2026)
 - [Warum wird mein Betrieb bei Google nicht gefunden? 5 Gründe](https://handwerk-auffindbar-machen.de/blog/warum-google-nicht-gefunden/)
-- [Google-Unternehmensprofil einrichten: Schritt-für-Schritt-Kurzanleitung](https://handwerk-auffindbar-machen.de/blog/google-unternehmensprofil-anleitung/)
 - [Google-Bewertungen bekommen, ohne dass es peinlich wird](https://handwerk-auffindbar-machen.de/blog/google-bewertungen-bekommen/)
 - [Schlechte Google-Bewertung erhalten - was jetzt?](https://handwerk-auffindbar-machen.de/blog/schlechte-google-bewertung-was-tun/)
 - [Google Maps für Handwerker: Warum du bei der Kartensuche nicht auftauchst](https://handwerk-auffindbar-machen.de/blog/google-maps-fuer-handwerker/)
